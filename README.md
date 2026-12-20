@@ -2,7 +2,7 @@
 
 **RanguCore** — программа для управления несколькими клиентами Roblox в Windows x64. В одном окне можно следить за нагрузкой на компьютер, переключаться между окнами Roblox и отслеживать игровое время.
 
-**[Скачать WPF 6.1 · ZIP](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-6.1-WPF.zip)** · **[Скачать Tray 1.1 · ZIP](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-v1.1-Tray.zip)**
+**[Скачать базовую 1.1 · RAR](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-1.1.rar)** · **[Скачать новую 1.2 на Rust · ZIP](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-v1.2-Rust.zip)**
 
 ## Основные возможности
 
@@ -15,9 +15,9 @@
 
 ## Чем отличаются версии
 
-WPF и Tray — две самостоятельные ветки разработки. У каждой своя нумерация версий.
+**RanguCore 1.1** — базовая версия на C# с интерфейсом WPF. **RanguCore 1.2** — более новая версия, переписанная на Rust. В ней можно назначать горячие клавиши и гибко распределять нагрузку между окнами. В разделе «Оформление» действие при закрытии окна теперь выбирается в отдельной карточке.
 
-| Характеристика | RanguCore 6.1 WPF | RanguCore 1.1 Tray |
+| Характеристика | 1.1 · Базовая (WPF) | 1.2 · Rust |
 | --- | --- | --- |
 | Язык разработки | C# | Rust |
 | Интерфейс | WPF | egui с отрисовкой через OpenGL |
@@ -29,9 +29,9 @@ WPF и Tray — две самостоятельные ветки разрабо�
 
 ## Какую версию выбрать?
 
-🔵 **[WPF 6.1](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-6.1-WPF.zip)** подойдёт, если вам удобны готовые лимиты нагрузки и вы хотите настроить внешний вид программы с помощью фотофонов, градиентов и эффектов.
+🔵 **[1.1 · Базовая](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-1.1.rar)** подойдёт, если вам удобны готовые лимиты нагрузки и вы хотите настроить внешний вид программы с помощью фотофонов, градиентов и эффектов.
 
-🟣 **[Tray 1.1](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-v1.1-Tray.zip)** подойдёт, если вы часто управляете окнами из трея, хотите назначить свои клавиши или распределить общий лимит процессора между фоновыми клиентами.
+🟣 **[1.2 · Rust](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-v1.2-Rust.zip)** подойдёт, если вы часто управляете окнами из трея, хотите назначить свои клавиши или распределить общий лимит процессора между фоновыми клиентами.
 
 ## Запуск
 
@@ -39,13 +39,13 @@ WPF и Tray — две самостоятельные ветки разрабо�
 2. Распакуйте выбранный архив в отдельную папку.
 3. Откройте `RanguCore.exe`. Подробная инструкция находится в `README.txt` рядом с программой.
 
-Оба архива содержат готовую программу и исходный код.
+Оба архива содержат готовую программу и исходный код. В инструкции внутри архива 1.1 сохранилось старое обозначение 6.1. В интерфейсе программы указано v1.1.
 
 <details>
 <summary>Контрольные суммы SHA-256</summary>
 
 ```text
-72d84fdeaabd8d117c95c15bf4065b827c861b594ef6d2a9892456128e94dc38  RanguCore-6.1-WPF.zip
-06a8d3a42a3fa6aff667429c876d4b879fa5f4efb6439570050d082c19dddba4  RanguCore-v1.1-Tray.zip
+536ffc3138adbf30b45f20d6db2608dee5183544a7b78bd07052edfc84b9d220  RanguCore-1.1.rar
+80c31771959db96bb3dd9a0de048fa41845c092f27f4d58a1d6bdaf5aec89e3f  RanguCore-v1.2-Rust.zip
 ```
 </details>
