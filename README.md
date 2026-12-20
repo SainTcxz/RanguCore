@@ -2,7 +2,7 @@
 
 **RanguCore** — программа для управления несколькими клиентами Roblox в Windows x64. В одном окне можно следить за нагрузкой на компьютер, переключаться между окнами Roblox и отслеживать игровое время.
 
-**[Скачать базовую 1.1 · RAR](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-1.1.rar)** · **[Скачать новую 1.2 на Rust · ZIP](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-v1.2-Rust.zip)**
+**[Скачать 1.1 · RAR](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-1.1.rar)** · **[Скачать 1.2 на Rust · ZIP](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-v1.2-Rust.zip)**
 
 ## Основные возможности
 
@@ -29,9 +29,9 @@
 
 ## Какую версию выбрать?
 
-🔵 **[1.1 · Базовая](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-1.1.rar)** подойдёт, если вам удобны готовые лимиты нагрузки и вы хотите настроить внешний вид программы с помощью фотофонов, градиентов и эффектов.
+🔵 **[1.1 · Базовая](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-1.1.rar)** Более старая версия, но такая же практичная и работоспособнная.
 
-🟣 **[1.2 · Rust](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-v1.2-Rust.zip)** подойдёт, если вы часто управляете окнами из трея, хотите назначить свои клавиши или распределить общий лимит процессора между фоновыми клиентами.
+🟣 **[1.2 · Rust](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-v1.2-Rust.zip)** Более новая версия.
 
 ## Запуск
 
