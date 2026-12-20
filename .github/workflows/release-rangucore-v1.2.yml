@@ -19,7 +19,7 @@ jobs:
         run: |
           set -euo pipefail
           for file in RanguCore-1.1.rar RanguCore-1.2-Rust.rar; do
-            gh api "repos/$GH_REPO/contents/$file?ref=$TARGET" -H "Accept: application/vnd.github.raw+json" > "$file"
+            curl -fsSL --retry 3 "https://raw.githubusercontent.com/$GH_REPO/$TARGET/$file" -o "$file"
           done
           sha256sum -c <<'HASHES'
           9c0c113740b91eb4176ae5218210cc1591d41c2e1cbabe44a17b55efcc84e742  RanguCore-1.1.rar
