@@ -6,7 +6,7 @@
 
 **RanguCore** lets you manage multiple Roblox clients on 64-bit Windows. Monitor system resources, switch between Roblox windows, and track playtime from a single dashboard.
 
-**[Download 1.1 · RAR](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-1.1.rar)** · **[Download 1.2 for Windows · Rust · ZIP](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-v1.2-Rust.zip)**
+**[Download 1.1 · RAR](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-1.1.rar)** · **[Download 1.2 · Rust · ZIP](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-v1.2-Rust.zip)**
 
 ### Key features
 
