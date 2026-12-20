@@ -6,7 +6,7 @@
 
 **RanguCore** lets you manage multiple Roblox clients on 64-bit Windows. Monitor system resources, switch between Roblox windows, and track playtime from a single dashboard.
 
-**[Download 1.1 · RAR](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-1.1.rar)** · **[Download 1.2 · Rust · ZIP](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-v1.2-Rust.zip)**
+**[Download 1.1 · RAR](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-1.1.rar)** · **[Download 1.2 · Rust · RAR](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-1.2-Rust.rar)**
 
 ### Key features
 
@@ -35,7 +35,7 @@
 
 🔵 **[1.1 · Basic](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-1.1.rar)** is the earlier version. It remains a practical choice for everyday Roblox window management.
 
-🟣 **[1.2 · Rust](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-v1.2-Rust.zip)** is the newer version. Choose it for customizable shortcuts and more control over CPU limits.
+🟣 **[1.2 · Rust](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-1.2-Rust.rar)** is the newer version. Choose it for customizable shortcuts and more control over CPU limits.
 
 ### Getting started
 
@@ -43,14 +43,14 @@
 2. Extract the archive you downloaded into a separate folder.
 3. Run `RanguCore.exe`. For detailed instructions, open `README.txt` in the same folder.
 
-Both archives include the executable and source code. The instructions bundled with version 1.1 still refer to the old version number, 6.1. The app displays v1.1.
+Both archives include the executable and source code.
 
 <details>
 <summary>SHA-256 checksums</summary>
 
 ```text
-536ffc3138adbf30b45f20d6db2608dee5183544a7b78bd07052edfc84b9d220  RanguCore-1.1.rar
-80c31771959db96bb3dd9a0de048fa41845c092f27f4d58a1d6bdaf5aec89e3f  RanguCore-v1.2-Rust.zip
+9c0c113740b91eb4176ae5218210cc1591d41c2e1cbabe44a17b55efcc84e742  RanguCore-1.1.rar
+fc32dc57b3f0540cf58839958ea9ce28d00de1bf41c5975f4f3e48163da38a54  RanguCore-1.2-Rust.rar
 ```
 </details>
 
@@ -60,7 +60,7 @@ Both archives include the executable and source code. The instructions bundled w
 
 **RanguCore** — программа для управления несколькими клиентами Roblox в Windows x64. В одном окне можно следить за нагрузкой на компьютер, переключаться между окнами Roblox и отслеживать игровое время.
 
-**[Скачать 1.1 · RAR](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-1.1.rar)** · **[Скачать 1.2 на Rust · ZIP](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-v1.2-Rust.zip)**
+**[Скачать 1.1 · RAR](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-1.1.rar)** · **[Скачать 1.2 на Rust · RAR](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-1.2-Rust.rar)**
 
 ### Основные возможности
 
@@ -89,7 +89,7 @@ Both archives include the executable and source code. The instructions bundled w
 
 🔵 **[1.1 · Базовая](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-1.1.rar)** — более ранняя версия. Она по-прежнему подходит для повседневного управления окнами Roblox.
 
-🟣 **[1.2 · Rust](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-v1.2-Rust.zip)** — более новая версия с настраиваемыми горячими клавишами и гибкими лимитами процессора.
+🟣 **[1.2 · Rust](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-1.2-Rust.rar)** — более новая версия с настраиваемыми горячими клавишами и гибкими лимитами процессора.
 
 ### Запуск
 
@@ -97,13 +97,13 @@ Both archives include the executable and source code. The instructions bundled w
 2. Распакуйте выбранный архив в отдельную папку.
 3. Откройте `RanguCore.exe`. Подробная инструкция находится в `README.txt` рядом с программой.
 
-Оба архива содержат готовую программу и исходный код. В инструкции внутри архива 1.1 сохранилось старое обозначение 6.1. В интерфейсе программы указано v1.1.
+Оба архива содержат готовую программу и исходный код.
 
 <details>
 <summary>Контрольные суммы SHA-256</summary>
 
 ```text
-536ffc3138adbf30b45f20d6db2608dee5183544a7b78bd07052edfc84b9d220  RanguCore-1.1.rar
-80c31771959db96bb3dd9a0de048fa41845c092f27f4d58a1d6bdaf5aec89e3f  RanguCore-v1.2-Rust.zip
+9c0c113740b91eb4176ae5218210cc1591d41c2e1cbabe44a17b55efcc84e742  RanguCore-1.1.rar
+fc32dc57b3f0540cf58839958ea9ce28d00de1bf41c5975f4f3e48163da38a54  RanguCore-1.2-Rust.rar
 ```
 </details>
