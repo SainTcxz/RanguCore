@@ -1,0 +1,27 @@
+name: Withdraw RanguCore v1.3
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/withdraw-rangucore-v13.yml']
+permissions:
+  contents: write
+jobs:
+  withdraw:
+    if: github.repository == 'SainTcxz/RanguCore'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Withdraw only release 491148910 and its v1.3 tag
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          repo=repos/SainTcxz/RanguCore
+          target=0be8e0cdd43e68fe0beb653fa61f499a0ea3e427
+          gh api "$repo/releases/491148910" | jq -e --arg sha "$target" '.tag_name == "v1.3" and .target_commitish == $sha'
+          test "$(gh api "$repo/git/ref/tags/v1.3" --jq .object.sha)" = "$target"
+          gh api -X DELETE "$repo/releases/491148910"
+          if gh api "$repo/git/ref/tags/v1.3" --jq .object.sha | grep -Fx "$target"; then
+            gh api -X DELETE "$repo/git/refs/tags/v1.3"
+          fi
+          gh api "$repo/releases/latest" --jq .tag_name
