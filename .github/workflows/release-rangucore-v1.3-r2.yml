@@ -1,0 +1,77 @@
+name: Publish RanguCore v1.3
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/release-rangucore-v1.3-r2.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'SainTcxz/RanguCore'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify archives and publish v1.3
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: SainTcxz/RanguCore
+          TARGET: 7b82dfd81c7492d23d7fc12080bb3d5b106a2d0f
+        run: |
+          set -euo pipefail
+          for file in RanguCore-1.1.rar RanguCore-v1.3-Rust.zip; do
+            curl -fsSL --retry 3 "https://raw.githubusercontent.com/$GH_REPO/$TARGET/$file" -o "$file"
+          done
+          sha256sum -c <<'HASHES'
+          9c0c113740b91eb4176ae5218210cc1591d41c2e1cbabe44a17b55efcc84e742  RanguCore-1.1.rar
+          d93305285d18732809e2932b9be7db3d3bb6b019966cc1d2a1e4a9f07a88ef72  RanguCore-v1.3-Rust.zip
+          HASHES
+          cat > notes.md <<'END'
+          ## Русский
+
+          **RanguCore 1.3 · Rust** для Windows x64. Скачайте **RanguCore-v1.3-Rust.zip**, завершите предыдущую версию через меню в трее, распакуйте архив в отдельную папку и запустите `RanguCore.exe`.
+
+          ### Исправления в 1.3-r2
+
+          - Обновлена обработка событий Windows, когда окно скрыто или свёрнуто.
+          - В трее RanguCore продолжает отслеживать клиенты Roblox, обрабатывать горячие клавиши и применять лимиты.
+          - Данные о нагрузке на видеокарту собираются только при открытой вкладке «Обзор».
+
+          При сборке из исходников сохраните папку `vendor` с изменённой версией eframe.
+
+          ### Сохранение лимита FPS
+
+          Закройте Roblox, выберите лимит в разделе «Производительность» и нажмите «Сохранить FPS».
+
+          - Если файла настроек нет, RanguCore создаст его. Если файлов несколько, программа выберет последний изменённый.
+          - Перед изменением существующего файла программа сохранит резервную копию, а после записи проверит значение.
+
+          Roblox может изменить настройки при запуске или ограничить частоту кадров.
+
+          **RanguCore-1.1.rar** — базовая версия на C# и WPF без изменений.
+
+          ---
+
+          ## English
+
+          **RanguCore 1.3 · Rust** for 64-bit Windows. Download **RanguCore-v1.3-Rust.zip**, exit the previous version from the system tray, extract the archive into a separate folder, and run `RanguCore.exe`.
+
+          ### Fixes in 1.3-r2
+
+          - Updated Windows event handling for hidden and minimized windows.
+          - RanguCore continues monitoring Roblox clients, handling shortcuts, and applying limits while in the system tray.
+          - GPU usage data is collected only while the Overview tab is open.
+
+          When building from source, keep the `vendor` folder containing the modified version of eframe.
+
+          ### Saving the FPS limit
+
+          Close Roblox, choose a limit under **Performance**, and click **Save FPS**.
+
+          - RanguCore creates a settings file if none exists. If it finds several, it uses the most recently modified one.
+          - It backs up the existing file before editing it and verifies the saved value afterward.
+
+          Roblox may override the setting at startup or cap the frame rate.
+
+          **RanguCore-1.1.rar** is the unchanged basic C# and WPF edition.
+          END
+          gh release create v1.3-r2 RanguCore-v1.3-Rust.zip RanguCore-1.1.rar --target "$TARGET" --title 'RanguCore 1.3-r2 · Rust' --notes-file notes.md --latest
