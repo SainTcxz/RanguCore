@@ -6,7 +6,7 @@
 
 **RanguCore** lets you manage multiple Roblox clients on 64-bit Windows. Monitor system resources, switch between Roblox windows, and track playtime from a single dashboard.
 
-**[Download 1.1 · RAR](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-1.1.rar)** · **[Download 1.2 · Rust · ZIP](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-v1.2-Rust.zip)**
+**[Download 1.1 · RAR](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-1.1.rar)** · **[Download 1.3 · Rust · ZIP](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-v1.3-Rust.zip)**
 
 ### Key features
 
@@ -19,9 +19,9 @@
 
 ### Version comparison
 
-**RanguCore 1.1** is the original C# version with a WPF interface. **RanguCore 1.2** is the newer version, rewritten in Rust. It lets you customize keyboard shortcuts and share a CPU budget across background clients. The **Appearance** section now has a dedicated card for choosing what happens when you close the window.
+**RanguCore 1.1** is the original C# version with a WPF interface. **RanguCore 1.3** is the newer version, rewritten in Rust. It lets you customize keyboard shortcuts and share a CPU budget across background clients. Use **Settings** to choose what happens when you close the window. Version 1.3 also verifies the FPS limit after saving it to the Roblox settings file.
 
-| Feature | 1.1 · Basic (WPF) | 1.2 · Rust |
+| Feature | 1.1 · Basic (WPF) | 1.3 · Rust |
 | --- | --- | --- |
 | Language | C# | Rust |
 | Interface | WPF | egui with OpenGL rendering |
@@ -35,7 +35,7 @@
 
 🔵 **[1.1 · Basic](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-1.1.rar)** is the earlier version. It remains a practical choice for everyday Roblox window management.
 
-🟣 **[1.2 · Rust](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-v1.2-Rust.zip)** is the newer version. Choose it for customizable shortcuts and more control over CPU limits.
+🟣 **[1.3 · Rust](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-v1.3-Rust.zip)** is the newer version. Choose it for customizable shortcuts and more control over CPU limits.
 
 ### Getting started
 
@@ -50,7 +50,7 @@ Both archives include the executable and source code.
 
 ```text
 9c0c113740b91eb4176ae5218210cc1591d41c2e1cbabe44a17b55efcc84e742  RanguCore-1.1.rar
-a2bd2bb29f8bd4c36ba4340a2287c7b92b3d39b66aa2afeaf6dba401b8edb802  RanguCore-v1.2-Rust.zip
+430b2575a1fd402ae65e0149e6ab35a1625cc5f21f273d257bf99b860350f5d5  RanguCore-v1.3-Rust.zip
 ```
 </details>
 
@@ -60,7 +60,7 @@ a2bd2bb29f8bd4c36ba4340a2287c7b92b3d39b66aa2afeaf6dba401b8edb802  RanguCore-v1.2
 
 **RanguCore** — программа для управления несколькими клиентами Roblox в Windows x64. В одном окне можно следить за нагрузкой на компьютер, переключаться между окнами Roblox и отслеживать игровое время.
 
-**[Скачать 1.1 · RAR](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-1.1.rar)** · **[Скачать 1.2 на Rust · ZIP](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-v1.2-Rust.zip)**
+**[Скачать 1.1 · RAR](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-1.1.rar)** · **[Скачать 1.3 на Rust · ZIP](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-v1.3-Rust.zip)**
 
 ### Основные возможности
 
@@ -73,9 +73,9 @@ a2bd2bb29f8bd4c36ba4340a2287c7b92b3d39b66aa2afeaf6dba401b8edb802  RanguCore-v1.2
 
 ### Чем отличаются версии
 
-**RanguCore 1.1** — базовая версия на C# с интерфейсом WPF. **RanguCore 1.2** — более новая версия, переписанная на Rust. В ней можно назначать горячие клавиши и гибко распределять нагрузку между окнами. В разделе «Оформление» действие при закрытии окна теперь выбирается в отдельной карточке.
+**RanguCore 1.1** — базовая версия на C# с интерфейсом WPF. **RanguCore 1.3** — более новая версия, переписанная на Rust. В ней можно назначать горячие клавиши и гибко распределять нагрузку между окнами. Действие при закрытии окна можно выбрать в разделе «Настройки». Версия 1.3 также проверяет лимит FPS после записи в файл настроек Roblox.
 
-| Характеристика | 1.1 · Базовая (WPF) | 1.2 · Rust |
+| Характеристика | 1.1 · Базовая (WPF) | 1.3 · Rust |
 | --- | --- | --- |
 | Язык разработки | C# | Rust |
 | Интерфейс | WPF | egui с отрисовкой через OpenGL |
@@ -89,7 +89,7 @@ a2bd2bb29f8bd4c36ba4340a2287c7b92b3d39b66aa2afeaf6dba401b8edb802  RanguCore-v1.2
 
 🔵 **[1.1 · Базовая](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-1.1.rar)** — более ранняя версия. Она по-прежнему подходит для повседневного управления окнами Roblox.
 
-🟣 **[1.2 · Rust](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-v1.2-Rust.zip)** — более новая версия с настраиваемыми горячими клавишами и гибкими лимитами процессора.
+🟣 **[1.3 · Rust](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-v1.3-Rust.zip)** — более новая версия с настраиваемыми горячими клавишами и гибкими лимитами процессора.
 
 ### Запуск
 
@@ -104,6 +104,6 @@ a2bd2bb29f8bd4c36ba4340a2287c7b92b3d39b66aa2afeaf6dba401b8edb802  RanguCore-v1.2
 
 ```text
 9c0c113740b91eb4176ae5218210cc1591d41c2e1cbabe44a17b55efcc84e742  RanguCore-1.1.rar
-a2bd2bb29f8bd4c36ba4340a2287c7b92b3d39b66aa2afeaf6dba401b8edb802  RanguCore-v1.2-Rust.zip
+430b2575a1fd402ae65e0149e6ab35a1625cc5f21f273d257bf99b860350f5d5  RanguCore-v1.3-Rust.zip
 ```
 </details>
