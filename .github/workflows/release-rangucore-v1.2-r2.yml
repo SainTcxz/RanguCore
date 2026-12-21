@@ -1,0 +1,49 @@
+name: Publish RanguCore v1.2-r2
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/release-rangucore-v1.2-r2.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'SainTcxz/RanguCore'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify archives and publish v1.2-r2
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: SainTcxz/RanguCore
+          TARGET: f3e77b2aa041a0a472c43d8748c5e73b796ef5ab
+        run: |
+          set -euo pipefail
+          for file in RanguCore-1.1.rar RanguCore-v1.2-Rust.zip; do
+            curl -fsSL --retry 3 "https://raw.githubusercontent.com/$GH_REPO/$TARGET/$file" -o "$file"
+          done
+          sha256sum -c <<'HASHES'
+          9c0c113740b91eb4176ae5218210cc1591d41c2e1cbabe44a17b55efcc84e742  RanguCore-1.1.rar
+          a2bd2bb29f8bd4c36ba4340a2287c7b92b3d39b66aa2afeaf6dba401b8edb802  RanguCore-v1.2-Rust.zip
+          HASHES
+          cat > notes.md <<'NOTES'
+          ## Русский
+
+          **RanguCore 1.2-r2** — второй выпуск версии 1.2 для Windows x64. Обновлённая сборка на Rust теперь доступна в формате ZIP. В интерфейсе программы по-прежнему указано 1.2.
+
+          - **RanguCore-v1.2-Rust.zip** — обновлённая версия на Rust. Требуется поддержка OpenGL.
+          - **RanguCore-1.1.rar** — базовая версия на C# и WPF без изменений. Требуется .NET Framework 4.8.
+
+          Завершите RanguCore через меню в трее, распакуйте выбранный архив в отдельную папку и запустите `RanguCore.exe`.
+
+          ---
+
+          ## English
+
+          **RanguCore 1.2-r2** is the second release of version 1.2 for 64-bit Windows. The updated Rust build is now available as a ZIP file. The app still displays version 1.2.
+
+          - **RanguCore-v1.2-Rust.zip** — updated Rust edition. Requires OpenGL support.
+          - **RanguCore-1.1.rar** — unchanged basic C# and WPF edition. Requires .NET Framework 4.8.
+
+          Exit RanguCore from the system tray, extract your chosen archive into a separate folder, and run `RanguCore.exe`.
+          NOTES
+          gh release create v1.2-r2 RanguCore-v1.2-Rust.zip RanguCore-1.1.rar --target "$TARGET" --title 'RanguCore 1.2-r2 · Rust' --notes-file notes.md --latest
