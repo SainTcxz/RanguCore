@@ -1,0 +1,81 @@
+name: Update bilingual release notes
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/r2-release-notes.yml']
+permissions:
+  contents: write
+jobs:
+  notes:
+    if: github.repository == 'SainTcxz/RanguCore'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Update only the body of v1.2-r2
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          endpoint=repos/SainTcxz/RanguCore/releases/490939764
+          gh api "$endpoint" | jq -e '.tag_name == "v1.2-r2" and .updated_at == "2026-12-21T09:05:12Z"' >/dev/null
+          cat > notes.md <<'END_NOTES'
+          ## Русский
+          
+          **RanguCore 1.2-r2** — второй выпуск версии 1.2 для Windows x64. Обновлённая сборка на Rust теперь доступна в формате ZIP. В интерфейсе программы по-прежнему указано 1.2.
+          
+          ### ⚙️ Новая вкладка «Настройки»
+          
+          - Выберите язык интерфейса и действие при закрытии окна.
+          - Укажите, какую вкладку открывать при запуске, или включите запоминание последней открытой вкладки.
+          - Включите автоматическое сворачивание бокового меню.
+          - Управляйте анимациями и уведомлениями Windows.
+          - Настройте горячие клавиши.
+          
+          ### 🎨 Интерфейс
+          
+          - Похожие настройки теперь собраны в группы.
+          - Во вкладке «Оформление» остались только визуальные параметры.
+          - У вкладки «Настройки» появилась собственная иконка.
+          - Названия и описания параметров стали понятнее.
+          
+          **Важно:** переключение между окнами через **Alt + 1–9** полностью удалено.
+          
+          ### Скачать и запустить
+          
+          - **RanguCore-v1.2-Rust.zip** — обновлённая версия на Rust. Требуется поддержка OpenGL.
+          - **RanguCore-1.1.rar** — базовая версия на C# и WPF без изменений. Требуется .NET Framework 4.8.
+          
+          Завершите RanguCore через меню в трее, распакуйте выбранный архив в отдельную папку и запустите `RanguCore.exe`.
+          
+          ---
+          
+          ## English
+          
+          **RanguCore 1.2-r2** is the second release of version 1.2 for 64-bit Windows. The updated Rust build is now available as a ZIP file. The app still displays version 1.2.
+          
+          ### ⚙️ New Settings tab
+          
+          - Choose the interface language and what happens when you close the window.
+          - Pick a startup tab or have RanguCore reopen the last tab you used.
+          - Enable automatic sidebar collapse.
+          - Manage animations and Windows notifications.
+          - Customize keyboard shortcuts.
+          
+          ### 🎨 Interface
+          
+          - Related settings are now grouped together.
+          - The Appearance tab now contains only visual options.
+          - The Settings tab has its own icon.
+          - Setting names and descriptions are clearer.
+          
+          **Important:** Support for switching windows with **Alt + 1–9** has been removed entirely.
+          
+          ### Download and run
+          
+          - **RanguCore-v1.2-Rust.zip** — updated Rust edition. Requires OpenGL support.
+          - **RanguCore-1.1.rar** — unchanged basic C# and WPF edition. Requires .NET Framework 4.8.
+          
+          Exit RanguCore from the system tray, extract your chosen archive into a separate folder, and run `RanguCore.exe`.
+          END_NOTES
+          gh api -X PATCH "$endpoint" -F body=@notes.md --jq .html_url
+          gh api "$endpoint" | jq -e --rawfile notes notes.md '.body == $notes'
