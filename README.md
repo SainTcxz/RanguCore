@@ -6,7 +6,7 @@
 
 **RanguCore** lets you manage multiple Roblox clients on 64-bit Windows. Monitor system resources, switch between Roblox windows, and track playtime from a single dashboard.
 
-**[Download 1.1 · RAR](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-1.1.rar)** · **[Download 1.2 · Rust · RAR](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-1.2-Rust.rar)**
+**[Download 1.1 · RAR](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-1.1.rar)** · **[Download 1.2 · Rust · ZIP](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-v1.2-Rust.zip)**
 
 ### Key features
 
@@ -35,7 +35,7 @@
 
 🔵 **[1.1 · Basic](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-1.1.rar)** is the earlier version. It remains a practical choice for everyday Roblox window management.
 
-🟣 **[1.2 · Rust](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-1.2-Rust.rar)** is the newer version. Choose it for customizable shortcuts and more control over CPU limits.
+🟣 **[1.2 · Rust](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-v1.2-Rust.zip)** is the newer version. Choose it for customizable shortcuts and more control over CPU limits.
 
 ### Getting started
 
@@ -50,7 +50,7 @@ Both archives include the executable and source code.
 
 ```text
 9c0c113740b91eb4176ae5218210cc1591d41c2e1cbabe44a17b55efcc84e742  RanguCore-1.1.rar
-fc32dc57b3f0540cf58839958ea9ce28d00de1bf41c5975f4f3e48163da38a54  RanguCore-1.2-Rust.rar
+a2bd2bb29f8bd4c36ba4340a2287c7b92b3d39b66aa2afeaf6dba401b8edb802  RanguCore-v1.2-Rust.zip
 ```
 </details>
 
@@ -60,7 +60,7 @@ fc32dc57b3f0540cf58839958ea9ce28d00de1bf41c5975f4f3e48163da38a54  RanguCore-1.2-
 
 **RanguCore** — программа для управления несколькими клиентами Roblox в Windows x64. В одном окне можно следить за нагрузкой на компьютер, переключаться между окнами Roblox и отслеживать игровое время.
 
-**[Скачать 1.1 · RAR](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-1.1.rar)** · **[Скачать 1.2 на Rust · RAR](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-1.2-Rust.rar)**
+**[Скачать 1.1 · RAR](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-1.1.rar)** · **[Скачать 1.2 на Rust · ZIP](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-v1.2-Rust.zip)**
 
 ### Основные возможности
 
@@ -89,7 +89,7 @@ fc32dc57b3f0540cf58839958ea9ce28d00de1bf41c5975f4f3e48163da38a54  RanguCore-1.2-
 
 🔵 **[1.1 · Базовая](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-1.1.rar)** — более ранняя версия. Она по-прежнему подходит для повседневного управления окнами Roblox.
 
-🟣 **[1.2 · Rust](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-1.2-Rust.rar)** — более новая версия с настраиваемыми горячими клавишами и гибкими лимитами процессора.
+🟣 **[1.2 · Rust](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-v1.2-Rust.zip)** — более новая версия с настраиваемыми горячими клавишами и гибкими лимитами процессора.
 
 ### Запуск
 
@@ -104,6 +104,6 @@ fc32dc57b3f0540cf58839958ea9ce28d00de1bf41c5975f4f3e48163da38a54  RanguCore-1.2-
 
 ```text
 9c0c113740b91eb4176ae5218210cc1591d41c2e1cbabe44a17b55efcc84e742  RanguCore-1.1.rar
-fc32dc57b3f0540cf58839958ea9ce28d00de1bf41c5975f4f3e48163da38a54  RanguCore-1.2-Rust.rar
+a2bd2bb29f8bd4c36ba4340a2287c7b92b3d39b66aa2afeaf6dba401b8edb802  RanguCore-v1.2-Rust.zip
 ```
 </details>
