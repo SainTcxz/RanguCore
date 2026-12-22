@@ -1,120 +1,74 @@
 # RanguCore
 
-**[Скачать RanguCore 1.4.1 · Download for Windows x64 (ZIP)](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-v1.4.1-Rust.zip)**
-
-**[Русский](#русский) · [English](#english)**
+**Windows x64 · Rust · v1.4.1** &nbsp; | &nbsp; [Русский](#русский) · [English](#english)
 
 ## Русский
 
-**RanguCore 1.4.1 · Windows x64 · Rust**
+**RanguCore** — бесплатная программа для управления несколькими окнами Roblox в Windows. Она показывает, сколько ресурсов использует каждый клиент, помогает расставить окна на одном или нескольких мониторах и ведёт статистику игрового времени по аккаунтам.
 
-Теперь можно видеть фактический FPS каждого клиента Roblox, настраивать расположение окон мышью и автоматически ограничивать нагрузку фоновых клиентов.
+Например, можно оставить основное окно на первом мониторе, разместить остальные сеткой на втором и ограничить нагрузку фоновых клиентов на процессор. Сохраните раскладку и закрепите места за аккаунтами, чтобы при следующем запуске не расставлять окна вручную.
 
-### 📊 Мониторинг производительности
+**[Скачать RanguCore 1.4.1 для Windows x64 (ZIP)](https://github.com/SainTcxz/RanguCore/releases/download/v1.4.1/RanguCore-v1.4.1-Rust.zip)** · [Что нового в 1.4.1](https://github.com/SainTcxz/RanguCore/releases/tag/v1.4.1)
 
-- Встроенный PresentMon измеряет FPS каждого клиента Roblox. Выбирать CSV-файлы вручную больше не нужно.
-- RanguCore автоматически ищет доступные датчики температуры процессора и видеокарты. Улучшена поддержка NVIDIA и Libre Hardware Monitor.
-- Если Windows не разрешает сбор данных, программа подскажет, каких разрешений не хватает.
+### Первый запуск
 
-### ⚡ Оптимизация
+1. Распакуйте весь архив в отдельную папку и запустите `RanguCore.exe`. Устанавливать Rust не нужно.
+2. Запустите Roblox и войдите в игру. На вкладке **«Запуск»** появится список открытых окон.
+3. Откройте **«Обзор»**, чтобы посмотреть нагрузку на компьютер, или **«Окна»**, чтобы настроить раскладку.
 
-- В умном режиме CPU стало проще распределять ресурсы между фоновыми клиентами.
-- Автооптимизация ограничивает нагрузку фоновых окон при высокой загрузке процессора и возвращает обычные лимиты, когда нагрузка снижается.
-- Экономичный режим реже обновляет статистику. При сворачивании в трей фоновые измерения приостанавливаются.
-- На вкладке «Обзор» появился компактный режим мониторинга.
+Если обновляете программу, сначала завершите RanguCore через меню в системном трее. Распакуйте архив в папку программы с заменой файлов. Прежние настройки загрузятся автоматически.
 
-### 👤 Аккаунты
+### Что можно настроить
 
-- Программа лучше распознаёт аккаунты Roblox, запоминает их и показывает аватары в списке.
-- Видно название текущей игры и время в игре за сегодня, последние 7 и 30 дней.
-- Для каждого аккаунта можно задать отдельные лимиты CPU и оперативной памяти.
+| Вкладка | Возможности |
+| --- | --- |
+| **Обзор** | Следите за FPS каждого клиента, загрузкой CPU и GPU, расходом оперативной памяти и температурой. Для быстрого просмотра включите компактный режим. |
+| **Аккаунты** | Смотрите текущую игру и время в игре за сегодня, последние 7 и 30 дней. Задавайте отдельные лимиты CPU и памяти для каждого аккаунта. |
+| **Производительность** | Ограничивайте нагрузку фоновых клиентов вручную или автоматически при высокой загрузке процессора. В экономичном режиме сама программа реже обновляет статистику. |
+| **Окна** | Перетаскивайте окна в редакторе раскладки, меняйте их размер и задавайте точные координаты. Сохраняйте схемы для повторного использования. |
+| **Оформление** | Выбирайте цвета, фон и визуальные эффекты. Сохраняйте темы и делитесь ими. |
+| **Настройки** | Выбирайте язык, горячие клавиши и уведомления. Настраивайте автозапуск, порядок вкладок и запуск в трее. Создавайте резервные копии настроек. |
 
-### 🖥️ Управление окнами
+### Как включить FPS и температуру
 
-- В визуальном редакторе раскладок можно перемещать окна и менять их размер мышью или вводить точные координаты.
-- Улучшена работа с несколькими мониторами. Позиции окон можно закреплять за аккаунтами.
-- Сохранённые раскладки можно применять быстрыми кнопками.
-- Список открытых окон теперь находится только на вкладке **«Запуск»**.
+В разделе **«Производительность» → «Температура и фактический FPS»** включите нужные показатели. Результаты появятся в **«Обзоре»**.
 
-### ⚙️ Настройки
-
-- Включайте автозапуск вместе с Windows и запуск в системном трее.
-- Меняйте порядок вкладок и скрывайте ненужные.
-- Проверяйте наличие обновлений и просматривайте журнал событий и ошибок.
-- Импортируйте и экспортируйте настройки, создавайте резервные копии конфигурации.
-
-### 🔔 Уведомления
-
-Отдельно включайте уведомления о запуске и закрытии клиента Roblox, отключении от игры, зависании клиента и высокой нагрузке на процессор.
-
-### 🎨 Интерфейс
-
-Переработали настройки производительности, убрали повторяющиеся элементы управления и сгруппировали связанные параметры. Добавили пояснения к сложным настройкам и улучшили русскую и английскую локализации.
-
-### 📦 Как обновиться
-
-1. Полностью закройте RanguCore через меню в системном трее.
-2. Распакуйте `RanguCore-v1.4.1-Rust.zip` и замените старые файлы в папке программы.
-3. Запустите `RanguCore.exe`. Прежние настройки загрузятся автоматически.
-
-> **Важно.** Для измерения FPS могут понадобиться права администратора. Доступность температурных датчиков зависит от оборудования и драйверов. Основные функции работают без дополнительных утилит.
+PresentMon входит в комплект. Для измерения FPS могут понадобиться права администратора. Доступность температурных датчиков зависит от оборудования и драйверов. Прочерк означает, что свежих данных пока нет.
 
 ---
 
 ## English
 
-**RanguCore 1.4.1 · Windows x64 · Rust**
+**RanguCore** is a free Windows app for managing multiple Roblox windows. It shows how much CPU and memory each client uses, helps you arrange windows across one or more monitors, and tracks playtime by account.
 
-See the actual frame rate of each Roblox client, arrange windows with your mouse, and automatically limit background CPU usage.
+For example, you can keep your main game on one monitor, arrange the other windows in a grid on a second monitor, and limit CPU usage for background clients. Save the layout and assign positions to accounts to reuse the same setup next time.
 
-### 📊 Performance monitoring
+**[Download RanguCore 1.4.1 for Windows x64 (ZIP)](https://github.com/SainTcxz/RanguCore/releases/download/v1.4.1/RanguCore-v1.4.1-Rust.zip)** · [What’s new in 1.4.1](https://github.com/SainTcxz/RanguCore/releases/tag/v1.4.1)
 
-- Built-in PresentMon measures FPS for each Roblox client. You no longer need to select CSV files manually.
-- RanguCore automatically detects available CPU and GPU temperature sensors. NVIDIA and Libre Hardware Monitor support has improved.
-- If Windows blocks monitoring, the app explains which permissions are missing.
+### Getting started
 
-### ⚡ Optimization
+1. Extract the entire archive into a separate folder and run `RanguCore.exe`. You don’t need to install Rust.
+2. Open Roblox and join a game. The **Launch** tab lists your open windows.
+3. Open **Overview** to check resource usage or **Windows** to arrange your layout.
 
-- The redesigned smart CPU mode makes it easier to share resources across background clients.
-- Automatic optimization limits background CPU usage under heavy load and restores the usual limits when usage drops.
-- Eco mode refreshes statistics less often. Background measurements pause when you minimize RanguCore to the system tray.
-- The Overview tab now offers a compact monitoring mode.
+To update, first exit RanguCore from the system tray menu. Extract the archive into the existing application folder and replace the old files. RanguCore loads your previous settings automatically.
 
-### 👤 Accounts
+### What you can do
 
-- RanguCore recognizes Roblox accounts more reliably, remembers them, and displays their avatars in the account list.
-- View the current game title and playtime for today, the last 7 days, and the last 30 days.
-- Set individual CPU and memory limits for each account.
+| Tab | Features |
+| --- | --- |
+| **Overview** | Monitor FPS for each client, CPU and GPU usage, memory, and temperatures. Switch to compact mode for a quick view. |
+| **Accounts** | See the current game and playtime for today, the last 7 days, and the last 30 days. Set CPU and memory limits for individual accounts. |
+| **Performance** | Limit background CPU usage manually or let RanguCore apply limits when CPU usage is high. Eco mode reduces how often the app refreshes statistics. |
+| **Windows** | Drag and resize windows in the layout editor or enter exact coordinates. Save layouts for reuse. |
+| **Appearance** | Customize colors, backgrounds, and visual effects. Save and share themes. |
+| **Settings** | Choose your language, shortcuts, and notifications. Configure startup, tab order, and system tray behavior. Back up your settings. |
 
-### 🖥️ Window management
+### How to enable FPS and temperature monitoring
 
-- Move and resize windows with your mouse in the visual layout editor or enter exact coordinates.
-- Multi-monitor support has improved. You can assign window positions to specific accounts.
-- Apply saved layouts with quick-access buttons.
-- The list of open windows now appears only on the **Launch** tab.
+Go to **Performance → Temperature and measured FPS** and enable the readings you want. The results appear in **Overview**.
 
-### ⚙️ Settings
-
-- Start RanguCore with Windows or launch it in the system tray.
-- Reorder tabs and hide the ones you do not use.
-- Check for updates and review the event and error log.
-- Import, export, and back up your settings.
-
-### 🔔 Notifications
-
-Choose separately whether to receive alerts when a Roblox client starts, closes, disconnects from a game, or stops responding, and when CPU usage is high.
-
-### 🎨 Interface
-
-We redesigned the performance settings, removed duplicate controls, and grouped related options. We also added explanations for advanced settings and improved the English and Russian translations.
-
-### 📦 How to update
-
-1. Exit RanguCore completely from the system tray menu.
-2. Extract `RanguCore-v1.4.1-Rust.zip` and replace the old files in the application folder.
-3. Run `RanguCore.exe`. Your existing settings will load automatically.
-
-> **Important.** FPS monitoring may require administrator privileges. Temperature sensor availability depends on your hardware and drivers. Core features work without additional utilities.
+PresentMon is included. Measuring FPS may require administrator privileges. Temperature sensor availability depends on your hardware and drivers. A dash means no recent reading is available.
 
 ---
 
