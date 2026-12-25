@@ -1,6 +1,6 @@
 # RanguCore
 
-**Windows x64 · Rust · v1.4.2** &nbsp; | &nbsp; [Русский](#русский) · [English](#english)
+**Windows x64 · Rust · v1.5.0** &nbsp; | &nbsp; [Русский](#русский) · [English](#english)
 
 ## Русский
 
@@ -8,7 +8,7 @@
 
 Например, можно оставить основное окно на первом мониторе, разместить остальные сеткой на втором и ограничить нагрузку фоновых клиентов на процессор. Сохраните раскладку и закрепите места за аккаунтами, чтобы при следующем запуске не расставлять окна вручную.
 
-**[Скачать RanguCore 1.4.2 для Windows x64 (ZIP)](https://github.com/SainTcxz/RanguCore/releases/download/v1.4.2/RanguCore-v1.4.2-Rust.zip)** · [Что нового в 1.4.2](https://github.com/SainTcxz/RanguCore/releases/tag/v1.4.2)
+**[Скачать RanguCore 1.5.0 для Windows x64 (ZIP)](https://github.com/SainTcxz/RanguCore/releases/download/v1.5.0/RanguCore-1.5.0-Rust.Winter.zip)** · [Что нового в 1.5.0](https://github.com/SainTcxz/RanguCore/releases/tag/v1.5.0)
 
 ### Первый запуск
 
@@ -24,6 +24,7 @@
 | --- | --- |
 | **Обзор** | Следите за загрузкой CPU и GPU, расходом оперативной памяти и температурой. Для быстрого просмотра включите компактный режим. |
 | **Аккаунты** | Смотрите текущую игру и время в игре за сегодня, последние 7 и 30 дней. Задавайте отдельные лимиты CPU и памяти для каждого аккаунта. |
+| **Игры** | Смотрите текущую игру и время в игре за всё время, добавляйте игры и заходите с удобством. |
 | **Производительность** | Ограничивайте нагрузку фоновых клиентов вручную или автоматически при высокой загрузке процессора. В экономичном режиме сама программа реже обновляет статистику. |
 | **Окна** | Перетаскивайте окна между мониторами и меняйте их размер прямо в предпросмотре раскладки. Сохраняйте схемы для повторного использования. |
 | **Оформление** | Выбирайте цвета, фон и визуальные эффекты. Сохраняйте темы и делитесь ими. |
@@ -43,7 +44,7 @@
 
 For example, you can keep your main game on one monitor, arrange the other windows in a grid on a second monitor, and limit CPU usage for background clients. Save the layout and assign positions to accounts to reuse the same setup next time.
 
-**[Download RanguCore 1.4.2 for Windows x64 (ZIP)](https://github.com/SainTcxz/RanguCore/releases/download/v1.4.2/RanguCore-v1.4.2-Rust.zip)** · [What’s new in 1.4.2](https://github.com/SainTcxz/RanguCore/releases/tag/v1.4.2)
+**[Download RanguCore 1.5.0 for Windows x64 (ZIP)](https://github.com/SainTcxz/RanguCore/releases/download/v1.5.0/RanguCore-1.5.0-Rust.Winter.zip)** · [What’s new in 1.5.0](https://github.com/SainTcxz/RanguCore/releases/tag/v1.5.0)
 
 ### Getting started
 
@@ -59,6 +60,7 @@ To update, first exit RanguCore from the system tray menu. Extract the archive i
 | --- | --- |
 | **Overview** | Monitor CPU and GPU usage, memory, and temperatures. Switch to compact mode for a quick view. |
 | **Accounts** | See the current game and playtime for today, the last 7 days, and the last 30 days. Set CPU and memory limits for individual accounts. |
+| **Games** | View your current game and total playtime, add new games, and access them with ease. |
 | **Performance** | Limit background CPU usage manually or let RanguCore apply limits when CPU usage is high. Eco mode reduces how often the app refreshes statistics. |
 | **Windows** | Drag windows between monitors and resize them directly in the layout preview. Save layouts for reuse. |
 | **Appearance** | Customize colors, backgrounds, and visual effects. Save and share themes. |
