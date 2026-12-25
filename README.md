@@ -74,7 +74,7 @@ To see temperatures in **Overview**, enable **Show temperatures on Overview** un
 
 ---
 
-SHA-256 · `RanguCore-v1.4.2-Rust.zip`
+SHA-256 · `RanguCore-v1.5.0-Rust.Winter.zip`
 
 ```text
 73160670bb77fa843c448397688ca242f667fbc6b826e33dee7fe280a45cf660
