@@ -1,81 +1,83 @@
-# RanguCore
+<div align="center">
+  <img src="RanguCore.png" width="112" alt="RanguCore">
+  <h1>RanguCore</h1>
 
-**Windows x64 · Rust · v1.5.0** &nbsp; | &nbsp; [Русский](#русский) · [English](#english)
+**Русский** · [English](README.en.md)
 
-## Русский
+![Version](https://img.shields.io/badge/v1.5.1-6745D4) ![Windows x64](https://img.shields.io/badge/Windows-x64-1672C4) ![Rust](https://img.shields.io/badge/Rust-CE582D)
 
-**RanguCore** — бесплатная программа для управления несколькими окнами Roblox в Windows. Она показывает, сколько ресурсов использует каждый клиент, помогает расставить окна на одном или нескольких мониторах и ведёт статистику игрового времени по аккаунтам.
+**[⬇ Скачать RanguCore 1.5.1 · Windows x64 (ZIP)](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-1.5.1-Rust.zip)**
 
-Например, можно оставить основное окно на первом мониторе, разместить остальные сеткой на втором и ограничить нагрузку фоновых клиентов на процессор. Сохраните раскладку и закрепите места за аккаунтами, чтобы при следующем запуске не расставлять окна вручную.
+[Что нового](RELEASE.md) · [Сообщить об ошибке](https://github.com/SainTcxz/RanguCore/issues) · [Лицензия](LICENSE.txt)
 
-**[Скачать RanguCore 1.5.0 для Windows x64 (ZIP)](https://github.com/SainTcxz/RanguCore/releases/download/v1.5.0/RanguCore-1.5.0-Rust.Winter.zip)** · [Что нового в 1.5.0](https://github.com/SainTcxz/RanguCore/releases/tag/v1.5.0)
+</div>
 
-### Первый запуск
+**RanguCore** помогает запускать игры Roblox, расставлять окна на одном или нескольких мониторах и снижать нагрузку на компьютер. Например, можно оставить активную игру на основном экране, а остальные окна разместить сеткой на втором и ограничить их нагрузку на процессор.
 
-1. Распакуйте весь архив в отдельную папку и запустите `RanguCore.exe`. Устанавливать Rust не нужно.
-2. Выберите браузер для входа в Roblox и запустите игру. На вкладке **«Запуск»** появится список открытых окон.
-3. Откройте **«Обзор»**, чтобы посмотреть нагрузку на компьютер, или **«Окна»**, чтобы настроить раскладку.
+## 🚀 Первый запуск
 
-Если обновляете программу, сначала завершите RanguCore через меню в системном трее. Распакуйте архив в папку программы с заменой файлов. Прежние настройки загрузятся автоматически.
+1. Распакуйте ZIP в отдельную папку и откройте `RanguCore.exe`. Для готовой программы Rust не нужен.
+2. Войдите в свой аккаунт на сайте Roblox через браузер.
+3. Откройте **Игры**, вставьте ссылку на игру или её числовой Place ID и нажмите **Добавить**.
+4. Выберите тот же браузер и нажмите **Играть** на карточке. Если браузер запросит разрешение открыть Roblox, подтвердите запуск.
 
-### Что можно настроить
+**Обновляетесь с 1.5.0?** В **Настройках** найдите «копия» и нажмите **Создать копию**. Завершите RanguCore через меню в трее, распакуйте новую версию в отдельную папку и запустите её. Настройки хранятся отдельно от программы.
 
-| Вкладка | Возможности |
+## 🎮 Как запустить два аккаунта
+
+1. Закройте все окна Roblox. В разделе **Запуск** включите **Несколько клиентов Roblox** до запуска первой игры.
+2. Войдите в разные аккаунты в двух браузерах.
+3. В **Играх** выберите первый браузер и нажмите **Играть**. Дождитесь входа в игру.
+4. Выберите второй браузер и повторите запуск. Оставьте RanguCore открытым.
+
+> **Почему второй запуск заблокирован?** Если режим нескольких клиентов выключен, RanguCore защищает текущую игру от перезапуска. Смена браузера и профиль «Мультиаккаунт» сами по себе этот режим не включают.
+
+Одновременный запуск зависит от версии Roblox, увеличивает нагрузку на ПК и может нарушать правила Roblox.
+
+## 🖥️ Где найти нужную функцию
+
+| Задача | Что открыть |
 | --- | --- |
-| **Обзор** | Следите за загрузкой CPU и GPU, расходом оперативной памяти и температурой. Для быстрого просмотра включите компактный режим. |
-| **Аккаунты** | Смотрите текущую игру и время в игре за сегодня, последние 7 и 30 дней. Задавайте отдельные лимиты CPU и памяти для каждого аккаунта. |
-| **Игры** | Смотрите текущую игру и время в игре за всё время, добавляйте игры и заходите с удобством. |
-| **Производительность** | Ограничивайте нагрузку фоновых клиентов вручную или автоматически при высокой загрузке процессора. В экономичном режиме сама программа реже обновляет статистику. |
-| **Окна** | Перетаскивайте окна между мониторами и меняйте их размер прямо в предпросмотре раскладки. Сохраняйте схемы для повторного использования. |
-| **Оформление** | Выбирайте цвета, фон и визуальные эффекты. Сохраняйте темы и делитесь ими. |
-| **Настройки** | Выбирайте язык, горячие клавиши и уведомления. Настраивайте автозапуск, порядок вкладок и запуск в трее. Создавайте резервные копии настроек. |
+| Проверить нагрузку на ПК и открытые клиенты | **Обзор** |
+| Посмотреть историю сеансов, сгруппировать аккаунты или добавить заметку | **Аккаунты** |
+| Найти сервер, посмотреть статистику или задать лимиты игры | **Игры → Детали**. Звезда на карточке добавляет игру в избранное. |
+| Расставить окна | **Окна** → выберите раскладку или **Вручную** → проверьте предпросмотр → **Разместить** |
+| Обновить диагностику системы | **Производительность → Нагрузка на ПК → Проверить ПК** |
+| Перенести цвета, эффекты и фон | **Оформление → Экспорт темы** или **Импорт темы** (`.rctheme`) |
 
-### Лимит FPS и температура
+## ⚡ Как выбрать профиль производительности
 
-В разделе **«Производительность»** можно посмотреть текущий лимит FPS из настроек Roblox, изменить его или снять ограничение.
+Начните с **Авто**. RanguCore учитывает характеристики ПК, число окон и текущую нагрузку. При длительной перегрузке программа снижает лимиты, а затем постепенно восстанавливает их.
 
-Чтобы видеть температуру в **«Обзоре»**, включите её отображение в разделе **«Производительность» → «Температура CPU и GPU»**. Доступность температурных датчиков зависит от оборудования и драйверов. Прочерк означает, что свежих данных пока нет.
+| Профиль | Лимит CPU в фоне | Когда окно свёрнуто |
+| --- | --- | --- |
+| Экономичный | 5% на окно | 3% |
+| Сбалансированный | 15% на окно | 8% |
+| Производительность | 35% на окно | 15% |
+| Мультиаккаунт | 30% на все фоновые окна вместе | До 5% на окно |
 
----
+При высокой нагрузке **Мультиаккаунт** снижает общий лимит и может приостановить очередь запуска. Когда вы возвращаетесь в игру, фоновый лимит снимается. Лимиты аккаунта и игры продолжают действовать.
 
-## English
+**Как сравнить режимы?** Раскройте **Сравнение нагрузки Roblox**, сохраните замер и смените профиль. Оставьте те же окна открытыми и дождитесь следующих 10 замеров.
 
-**RanguCore** is a free Windows app for managing multiple Roblox windows. It shows how much CPU and memory each client uses, helps you arrange windows across one or more monitors, and tracks playtime by account.
+<details>
+<summary><b>Как изменить лимит FPS?</b></summary>
 
-For example, you can keep your main game on one monitor, arrange the other windows in a grid on a second monitor, and limit CPU usage for background clients. Save the layout and assign positions to accounts to reuse the same setup next time.
+Число FPS в профиле — рекомендация. Полностью закройте Roblox, откройте **Лимит FPS**, введите значение от 1 до 360 и нажмите **Сохранить**. Под полем виден лимит из файла Roblox. Для отмены нажмите **Убрать лимит**.
 
-**[Download RanguCore 1.5.0 for Windows x64 (ZIP)](https://github.com/SainTcxz/RanguCore/releases/download/v1.5.0/RanguCore-1.5.0-Rust.Winter.zip)** · [What’s new in 1.5.0](https://github.com/SainTcxz/RanguCore/releases/tag/v1.5.0)
+</details>
 
-### Getting started
+<details>
+<summary><b>Где хранятся данные и что входит в копию?</b></summary>
 
-1. Extract the entire archive into a separate folder and run `RanguCore.exe`. You don’t need to install Rust.
-2. Choose a browser to sign in to Roblox and launch a game. The **Launch** tab lists your open windows.
-3. Open **Overview** to check resource usage or **Windows** to arrange your layout.
+Нажмите **Win + R** и введите `%LOCALAPPDATA%\RanguCoreRust`. Основные настройки находятся в `settings.json`.
 
-To update, first exit RanguCore from the system tray menu. Extract the archive into the existing application folder and replace the old files. RanguCore loads your previous settings automatically.
+- **Создать копию** сохраняет конфигурацию, профили, заметки и статистику. **Восстановить** заменяет текущую конфигурацию. Копии могут содержать личные данные.
+- **Экспорт настроек** переносит лимиты, раскладки и горячие клавиши в `.rcsettings`.
+- Ссылки на приватные серверы хранятся отдельно в зашифрованном файле `servers.dat` и в копию не входят.
 
-### What you can do
+</details>
 
-| Tab | Features |
-| --- | --- |
-| **Overview** | Monitor CPU and GPU usage, memory, and temperatures. Switch to compact mode for a quick view. |
-| **Accounts** | See the current game and playtime for today, the last 7 days, and the last 30 days. Set CPU and memory limits for individual accounts. |
-| **Games** | View your current game and total playtime, add new games, and access them with ease. |
-| **Performance** | Limit background CPU usage manually or let RanguCore apply limits when CPU usage is high. Eco mode reduces how often the app refreshes statistics. |
-| **Windows** | Drag windows between monitors and resize them directly in the layout preview. Save layouts for reuse. |
-| **Appearance** | Customize colors, backgrounds, and visual effects. Save and share themes. |
-| **Settings** | Choose your language, shortcuts, and notifications. Configure startup, tab order, and system tray behavior. Back up your settings. |
+## 📄 Лицензия
 
-### FPS limit and temperatures
-
-Open **Performance** to view the current FPS limit from your Roblox settings, change it, or remove it.
-
-To see temperatures in **Overview**, enable **Show temperatures on Overview** under **Performance → CPU and GPU temperatures**. Temperature sensor availability depends on your hardware and drivers. A dash means no recent reading is available.
-
----
-
-SHA-256 · `RanguCore-v1.5.0-Rust.Winter.zip`
-
-```text
-73160670bb77fa843c448397688ca242f667fbc6b826e33dee7fe280a45cf660
-```
+© 2026 [SainTcxz](https://github.com/SainTcxz). Приложением можно пользоваться без согласования. Чтобы включить код RanguCore или его изменённые фрагменты в свою программу, сначала получите явное одобрение автора. [Полные условия и контакты](LICENSE.txt).

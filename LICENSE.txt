@@ -1,0 +1,70 @@
+Лицензия RanguCore 1.5.1
+© 2026 SainTcxz
+
+Русский  /  English below
+
+Использование приложения
+------------------------
+Вы можете запускать RanguCore и пользоваться приложением без уведомления
+автора и без его одобрения.
+
+Использование исходного кода
+----------------------------
+Прежде чем включать исходный код RanguCore целиком или частично в свою
+программу, уведомите автора SainTcxz и дождитесь его явного одобрения.
+Это условие распространяется и на изменённые фрагменты кода, в том числе
+в бесплатных, коммерческих и внутренних проектах.
+
+Укажите название или краткое описание проекта и перечислите части кода,
+которые хотите использовать. Отправьте запрос одним из двух способов.
+
+Электронная почта   exiitxrivvis@gmail.com
+GitHub Issues       https://github.com/SainTcxz/RanguCore/issues
+
+Публиковать свой код и личные данные не требуется. Само уведомление
+не даёт разрешения. Отсутствие ответа не означает согласия.
+
+Получив одобрение автора, вы можете использовать, изменять и распространять
+одобренные части кода в составе указанной в запросе программы.
+
+Область действия
+----------------
+Эти условия относятся только к оригинальному коду RanguCore, права на
+который принадлежат автору. Сторонние библиотеки и другие компоненты
+сохраняют свои лицензии. Права на логотипы и иллюстрации по этой лицензии
+не передаются.
+
+=== English ===
+
+RanguCore 1.5.1 License
+© 2026 SainTcxz
+
+Using the application
+---------------------
+You may run and use RanguCore without notifying the author or obtaining
+the author's approval.
+
+Using the source code
+---------------------
+Before incorporating any or all of the RanguCore source code into your own
+software, notify the author, SainTcxz, and wait for explicit approval.
+This requirement also applies to modified portions of the code, including
+use in free, commercial, and internal projects.
+
+Provide the project name or a brief description and identify the portions
+of the code you wish to use. Submit your request by email or via GitHub Issues.
+
+Email            exiitxrivvis@gmail.com
+GitHub Issues    https://github.com/SainTcxz/RanguCore/issues
+
+You do not need to publish your code or personal information. Notification
+alone does not grant permission. Silence does not constitute approval.
+
+Once the author grants approval, you may use, modify, and distribute the
+approved portions of the code as part of the software identified in your request.
+
+Scope
+-----
+These terms apply only to the original RanguCore code for which the author
+holds the rights. Third-party libraries and other components remain subject
+to their own licenses. This license grants no rights to logos or illustrations.
