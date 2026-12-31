@@ -4,9 +4,9 @@
 
 **Русский** · [English](README.en.md)
 
-![Version](https://img.shields.io/badge/v1.5.1-6745D4) ![Windows x64](https://img.shields.io/badge/Windows-x64-1672C4) ![Rust](https://img.shields.io/badge/Rust-CE582D)
+![Version](https://img.shields.io/badge/v1.6.0-6745D4) ![Windows x64](https://img.shields.io/badge/Windows-x64-1672C4) ![Rust](https://img.shields.io/badge/Rust-CE582D)
 
-**[⬇ Скачать RanguCore 1.5.1 · Windows x64 (ZIP)](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-1.5.1-Rust.zip)**
+**[⬇ Скачать RanguCore 1.6.0 · Windows x64 (RAR)](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-1.6.0-Rust.rar)**
 
 [Что нового](RELEASE.md) · [Сообщить об ошибке](https://github.com/SainTcxz/RanguCore/issues) · [Лицензия](LICENSE.txt)
 
@@ -16,7 +16,7 @@
 
 ## 🚀 Первый запуск
 
-1. Распакуйте ZIP в отдельную папку и откройте `RanguCore.exe`. Для готовой программы Rust не нужен.
+1. Распакуйте RAR в отдельную папку и откройте `RanguCore.exe`. Для готовой программы Rust не нужен.
 2. Войдите в свой аккаунт на сайте Roblox через браузер.
 3. Откройте **Игры**, вставьте ссылку на игру или её числовой Place ID и нажмите **Добавить**.
 4. Выберите тот же браузер и нажмите **Играть** на карточке. Если браузер запросит разрешение открыть Roblox, подтвердите запуск.
