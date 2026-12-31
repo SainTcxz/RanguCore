@@ -1,4 +1,4 @@
-Лицензия RanguCore 1.5.1
+Лицензия RanguCore 1.6.0
 © 2026 SainTcxz
 
 Русский  /  English below
@@ -36,7 +36,7 @@ GitHub Issues       https://github.com/SainTcxz/RanguCore/issues
 
 === English ===
 
-RanguCore 1.5.1 License
+RanguCore 1.6.0 License
 © 2026 SainTcxz
 
 Using the application
