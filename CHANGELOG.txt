@@ -1,0 +1,48 @@
+﻿RanguCore 1.6.0 — Smart Optimizer 2.0  |  Windows x64
+Изменения относительно 1.5.1
+
+Добавлено
+• Распределение бюджета CPU с весами аккаунтов, нижней границей, резервом
+  и защитой активного, загружающегося и неотвечающего клиента.
+• Smart RAM, наблюдение за ростом памяти, оценка пользы сокращения рабочего
+  набора. Контроль выделенной и общей видеопамяти, адаптивный размер окон.
+• Правила EcoQoS, исключения аккаунтов и игр, остановка ограничений по кнопке
+  и горячей клавише. Отдельная настройка паузы запусков при перегрузке.
+• Диагностика, история действий, графики за разные периоды, локальная
+  статистика игр и рекомендации при достаточном количестве наблюдений.
+• Профили «Свои настройки» и «Ультраэкономия», центр уведомлений.
+
+Улучшено и исправлено
+• Обзор показывает версию клиента. Обновлены страницы производительности,
+  управление окнами, описания и применение прозрачности карточек.
+• Стабилизированы переходы профилей и лимитов. Пропущенный замер GPU
+  прерывает серию перегрузки. Уточнено различие между RAM, VRAM и commit.
+• Восстановление позиции после сворачивания, учёт смены дисплея и PID.
+  В EXE встроены оригинальные варианты иконки и сведения о версии.
+• Ограничены очереди и история, уменьшены копирования при рисовании,
+  добавлены повторное подключение дисковых счётчиков и повтор записи настроек.
+• Схема 2. Исходная конфигурация копируется до перехода. Пять автокопий,
+  режим чтения при сбое и восстановление с сохранением повреждённого файла.
+
+=== English ===
+Changes since 1.5.1
+
+Added
+• Weighted CPU budgets, reserve and floor controls, focus, loading and
+  hang protection. Smart RAM, memory growth tracking and trim evaluation.
+• Dedicated and shared GPU memory monitoring and adaptive window sizing.
+• EcoQoS rules, account and game exceptions, emergency release and shortcut,
+  configurable launch pausing, Custom and Ultra Economy profiles.
+• Diagnostics, action history, charts, local game statistics, estimates
+  after sufficient observations and a notification center.
+
+Improved and fixed
+• Overview shows the client version. Revised performance pages, window
+  controls, help text and card opacity. Original icon and EXE version resources.
+• Smoother profile and limit changes. Missing GPU samples break overload
+  streaks. RAM, VRAM and commit are distinguished. Window placement recovery,
+  display changes and PID reuse are handled.
+• Bounded queues and histories, fewer rendering copies, disk counter retries
+  and settings write retries.
+• Schema 2 takes a snapshot before migration, retains five rolling backups
+  and supports read-only fallback and recovery with original file archival.

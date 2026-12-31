@@ -8,11 +8,17 @@
 
 **[⬇ Download RanguCore 1.6.0 · Windows x64 (RAR)](https://github.com/SainTcxz/RanguCore/raw/refs/heads/main/RanguCore-1.6.0-Rust.rar)**
 
-[Release notes](#whats-new-in-151) · [Report an issue](https://github.com/SainTcxz/RanguCore/issues) · [License](LICENSE.txt)
+[What’s new in 1.6.0](CHANGELOG.txt) · [User guide](SMART-OPTIMIZER.txt) · [Report an issue](https://github.com/SainTcxz/RanguCore/issues) · [License](LICENSE.txt)
 
 </div>
 
 **RanguCore** helps you launch Roblox games, arrange windows across monitors, and manage CPU usage. Keep your active game on the main screen, for example, and tile the other windows on a second monitor with a shared CPU limit.
+
+## What’s new in 1.6.0
+
+**Smart Optimizer 2.0** divides CPU time among background windows based on account priority. It tracks RAM usage over time, shows dedicated and shared GPU memory usage, and can shrink background windows under heavy load.
+
+**Overview** now shows the client version. Open **Settings → Notification center** to review past notifications and choose which ones to display. RanguCore also restores window positions more reliably after you minimize a window or switch displays.
 
 ## 🚀 Getting started
 
@@ -21,7 +27,9 @@
 3. Open **Games**, paste a game URL or enter its numeric Place ID, and click **Add**.
 4. Select the same browser and click **Play** on the game card. If the browser asks to open Roblox, confirm.
 
-**Upgrading from 1.5.0?** In **Settings**, search for “backup” and click **Back up**. Quit RanguCore from the system tray, extract the new version to a separate folder, and launch it. Settings are stored outside the app folder.
+**Upgrading to 1.6.0?** In **Settings**, search for “backup” and click **Back up**. Quit RanguCore from the system tray, extract the new version to a separate folder, and launch it. Settings are stored outside the app folder.
+
+Before migrating your settings to the new format, RanguCore saves the original configuration. It keeps five rolling backups and can switch to read-only mode if loading fails. Recovery preserves a separate copy of the damaged file.
 
 ## 🎮 How to use two accounts
 
@@ -42,23 +50,41 @@ Running multiple clients depends on your Roblox version, increases system load, 
 | Review session history, group accounts, or add notes | **Accounts** |
 | Find a server, view stats, or set game limits | **Games → Details**. Click the star on a card to save a favorite. |
 | Arrange windows | **Windows** → choose a layout or **Manual** → check the preview → **Arrange** |
-| Refresh system diagnostics | **Performance → System usage → Check PC** |
+| Refresh system diagnostics | **Performance → Overview → Check PC** |
 | Transfer colors, effects, and backgrounds | **Appearance → Export theme** or **Import theme** (`.rctheme`) |
 
-## ⚡ Choose a performance profile
+## ⚡ Smart Optimizer 2.0
 
-Start with **Auto**. RanguCore considers your hardware, the number of open windows, and current system load. It lowers limits under sustained load and gradually restores them as usage drops.
+### Choose a profile
 
-| Profile | Background CPU limit | Minimized |
-| --- | --- | --- |
-| Economy | 5% per window | 3% |
-| Balanced | 15% per window | 8% |
-| Performance | 35% per window | 15% |
-| Multi-account | 30% shared across background windows | Up to 5% per window |
+Start with **Auto** to let RanguCore select a profile based on your hardware and sustained load. Choose **Multi-account** to share a CPU budget across several windows, **Custom** to restore your manual settings, or **Off** to disable optimization.
 
-Under heavy load, **Multi-account** lowers the shared limit and may pause queued launches. When you return to a game, its background limit is lifted. Account and game limits still apply.
+These are starting values. CPU percentages refer to the entire processor. FPS values are suggestions. Switching profiles leaves the FPS limit in the Roblox settings file unchanged.
 
-**Want to compare profiles?** Open **Compare Roblox usage**, click **Set baseline**, and switch profiles. Keep the same windows open for the next 10 samples.
+| Profile | Background CPU | Minimized CPU | Suggested FPS |
+| --- | --- | --- | --- |
+| Ultra Economy | 3% shared | 1% | 15 |
+| Economy | 5% per window | 3% | 20 |
+| Balanced | 15% per window | 8% | 30 |
+| Multi-account | 30% shared | 5% | 30 |
+| Performance | 35% per window | 15% | 60 |
+
+### Measure the effect
+
+1. Open **Performance → Overview**, wait for readings, click **Check PC**, and save a baseline.
+2. Change one setting. Keep the same windows, game scene, and FPS. Wait for at least 10 new samples.
+3. Compare CPU usage, available RAM, disk activity, and game responsiveness. Diagnostics shows charts and the reason for the last action. Game estimates appear once RanguCore has enough local samples.
+
+### Adjust individual settings
+
+- **CPU.** Set account priorities, a CPU reserve, and a minimum share per window. With a 10% minimum, five windows can use up to 50% of the CPU even with a smaller shared budget. Returning to a game lifts its background limit. Individual caps may still apply.
+- **Smart RAM.** **Gentle** warns you when memory runs low. **Smart** can trim the working set of a client that has been idle for a long time. If the game stutters or disk activity rises afterward, disable forced trims.
+- **GPU.** You can shrink background windows only when the GPU is overloaded. Desktop resolution stays the same. RanguCore skips minimized and full-screen windows. Compare GPU usage before and after resizing.
+- **Background windows and launches.** EcoQoS checks account rules first, then game rules, then window state. You can pause queued launches under heavy load independently of the client count limit.
+
+> **Need to lift limits quickly?** Click **Release all limits** or use the shortcut you assigned. Check that the windows returned to their original positions. Your profiles and layouts stay saved. Resume optimization when ready.
+
+The [Smart Optimizer 2.0 guide](SMART-OPTIMIZER.txt) covers low-end PCs, examples, and Windows limitations. Scroll to **English** for the translated guide.
 
 <details>
 <summary><b>How do I change the FPS limit?</b></summary>
@@ -77,12 +103,6 @@ Press **Win + R** and enter `%LOCALAPPDATA%\RanguCoreRust`. The main settings fi
 - Private server links are encrypted in `servers.dat` and excluded from backups.
 
 </details>
-
-## What's new in 1.5.1
-
-- **New** — Multi-account performance mode, automatic tuning based on hardware and live usage, updated diagnostics, and bilingual documentation and license.
-- **Improved** — Revised controls, icons, tooltips, and notifications. Session history has more space. Background tasks, animations, and image caching are more efficient.
-- **Fixed** — Logo rendering, accidental restarts of active Roblox clients, and the selected FPS limit display. This release also improves stability.
 
 ## 📄 License
 

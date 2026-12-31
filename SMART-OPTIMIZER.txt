@@ -1,0 +1,137 @@
+﻿RanguCore 1.6.0  |  Smart Optimizer 2.0
+Руководство пользователя  /  User guide
+
+1. С чего начать
+Откройте «Производительность → Обзор». Дождитесь показаний, нажмите
+«Проверить ПК» и сохраните замер для сравнения. Оставьте те же окна, сцену
+и FPS. Измените один параметр, дождитесь как минимум 10 новых измерений.
+Сравните загрузку CPU, доступную ОЗУ, активность диска и отзывчивость.
+В расширенном режиме доступны пороги, интервалы и исключения.
+
+2. Профили
+Стартовые значения. CPU — доля всего процессора, FPS — рекомендация.
+Профиль                CPU в фоне       Свёрнуто     FPS
+Ультраэкономия         3% на всех       1%           15
+Экономичный            5% на окно       3%           20
+Сбалансированный      15% на окно       8%           30
+Мультиаккаунт         30% на всех       5%           30
+Производительность    35% на окно      15%           60
+
+«Авто» выбирает профиль по мощности ПК и устойчивой нагрузке. Для нескольких
+окон с общим бюджетом выберите «Мультиаккаунт». Сам запуск нескольких
+клиентов включается отдельно. «Свои настройки» возвращает ручные значения.
+«Выкл.» отключает оптимизацию. Смена профиля меняет функции и лимиты.
+Записанный в файл Roblox лимит FPS меняется отдельно при закрытой игре.
+
+3. Настройка
+• CPU. Укажите важность аккаунта. Для нижней границы 10% выберите «Свои
+  настройки», включите динамическое распределение и задайте минимум 10%.
+  При пяти окнах это до 50% на минимумы даже при меньшем общем бюджете.
+  Учитывайте персональные потолки и исключения. Для игры в фокусе фоновый
+  лимит снимается, явно заданный индивидуальный лимит может сохраниться.
+• ОЗУ. «Выключено» исключает принудительную очистку. «Бережный» предупреждает.
+  «Умный» при нехватке памяти может сократить рабочий набор одного давно
+  неактивного клиента. Исходный интервал — 240 с на процесс. «Агрессивный»
+  вмешивается раньше и может вызывать задержки. Уменьшение рабочего набора
+  не освобождает частную выделенную память. Следите за диском и откликом.
+• GPU. Включите уменьшение фоновых окон, выберите размеры и задержки.
+  Для работы только при перегрузке включите соответствующее условие.
+  При переходе в игру проверьте восстановление размера и позиции. Свёрнутые
+  и полноэкранные окна пропускаются. Разрешение рабочего стола не меняется.
+  Оцените результат по замерам до и после в одинаковой сцене.
+• Фоновые окна. Настройте задержку и исключения. В EcoQoS правило аккаунта
+  имеет приоритет над игрой, затем учитывается состояние окна. Оставляйте
+  защиту загрузки и зависаний включённой.
+• Запуск. «Приостанавливать новые запуски при перегрузке» управляет очередью.
+  При отключении самостоятельно следите за свободной ОЗУ и пределом выделения.
+  Лимит количества клиентов остаётся отдельной настройкой.
+• Диагностика и статистика. Смотрите причину последнего действия и графики.
+  Пустое значение означает отсутствие данных. Прогноз по игре требует
+  нескольких измерений. Локальное обучение можно отключить и очистить.
+  В «Настройках» найдите «Центр уведомлений» для истории и управления показом.
+• Аварийная остановка. Нажмите «Снять все ограничения» или назначьте
+  сочетание в настройках горячих клавиш. Проверьте восстановление окон.
+  Для продолжения возобновите оптимизацию. Раскладки и профили сохраняются.
+
+4. Слабый ПК
+Начните с одного клиента, профиля «Экономичный», бережного управления ОЗУ
+и включённой защиты запуска. При нехватке GPU попробуйте 960 × 540 в фоне,
+затем 640 × 360. При необходимости снизьте графику в игре и проверьте
+20–30 FPS. Отключите анимацию и предпросмотр, сверните менеджер в трей.
+Экономия ресурсов RanguCore может приостановить мониторинг GPU и температур.
+Если диск занят или игра подтормаживает, отключите принудительную очистку,
+ослабьте лимит CPU и сократите число клиентов. Не отключайте системное
+сжатие памяти ради уменьшения показателя Memory Compression.
+
+5. Ограничения
+Права доступа и уже назначенные Windows Job Objects могут помешать установке
+или снятию лимита. После аварийного завершения восстановление не гарантировано.
+Поддержка EcoQoS, температур и счётчиков зависит от Windows и драйверов.
+Максимальная загрузка движка не равна сумме разных движков. Общая видеопамять
+использует системную ОЗУ. Минимальный размер окна задаёт клиент. Снижение
+размера не гарантирует снижение GPU. Статистика не гарантирует FPS или
+конкретное число клиентов. Фото хранится по пути, приватные ссылки защищены
+Windows и зависят от профиля пользователя. Не публикуйте личные резервные копии.
+
+=== English ===
+
+1. Establish a baseline
+Open Performance → Overview, use Check PC and save a baseline. Keep the same
+clients, scene and FPS. Adjust one setting and wait for at least 10 samples.
+Compare CPU, available RAM, disk activity and responsiveness. Advanced view
+exposes thresholds, timing and exclusions.
+
+2. Starting profiles
+CPU is a percentage of the entire processor. FPS is a suggestion.
+Profile              Background CPU       Minimized     FPS
+Ultra Economy        3% shared            1%            15
+Economy              5% per window        3%            20
+Balanced            15% per window        8%            30
+Multi-account       30% shared            5%            30
+Performance         35% per window       15%            60
+
+Auto uses hardware and sustained load. Multi-account shares CPU among windows.
+Enable multiple launches separately. Custom restores manual values. Off disables
+optimization. Switching profiles changes controls and limits. To change the FPS
+setting on disk, close Roblox and save it separately.
+
+3. Controls
+• CPU. Set account importance. For a 10% floor, choose Custom, enable dynamic
+  allocation and set the minimum to 10%. Five floors may consume 50% even
+  with a smaller budget. Check individual caps. Focus removes background
+  limits, while explicit game or account limits may still apply.
+• RAM. Off avoids forced trims. Gentle warns. Smart can trim one long-idle
+  client under pressure. Default interval is 240 seconds per process.
+  Aggressive intervenes sooner and may cause stalls. A smaller working set
+  does not imply less private commit. Watch disk activity and responsiveness.
+• GPU. Enable background resizing, choose sizes and delays, and optionally
+  restrict it to overload. Refocus to check restoration. Minimized and full
+  screen windows are skipped. Desktop resolution stays unchanged. Compare
+  measurements before and after using the same game scene.
+• Background. Set delays and exclusions. EcoQoS evaluates account, game and
+  window state in that order. Keep loading and hang protection enabled.
+• Launch queue. Enable pausing under overload. If disabled, monitor free RAM
+  and system commit yourself. The manual client count cap is separate.
+• Diagnostics and statistics. Review recent actions and charts. Missing
+  readings are unknown. Estimates require samples. Local learning can be
+  disabled or cleared. Search Settings for Notification center.
+• Emergency. Click Release all limits or assign a shortcut in Settings.
+  Check restored windows and resume optimization when ready. Saved layouts
+  and profiles remain available.
+
+4. Low-end PCs
+Start with one client, Economy, Gentle RAM and launch protection. For high
+GPU load try 960 × 540 in the background, then 640 × 360. Reduce graphics
+in the game and test 20–30 FPS. Disable animation and previews, then use
+the tray. RanguCore economy may pause GPU and temperature monitoring.
+If disk activity or stutter increases, disable forced trims, relax CPU caps
+and reduce client count. Leave Windows memory compression enabled.
+
+5. Limits
+Access rights and existing Job Objects can prevent changes or restoration.
+Recovery after a crash is not guaranteed. EcoQoS, temperatures and counters
+depend on Windows and drivers. Independent GPU engines are not additive.
+Shared GPU memory uses RAM. Roblox may enforce a minimum size. Resizing
+may not reduce GPU usage. Forecasts cannot guarantee FPS or client counts.
+Wallpaper is referenced by path. Private links depend on Windows user
+protection. Keep personal backups private.
